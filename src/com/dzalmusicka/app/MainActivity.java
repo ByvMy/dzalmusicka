@@ -208,6 +208,32 @@ public class MainActivity extends Activity {
         scheduleBackground();
         handler.post(tickRunnable);
         loadSongs();
+        // Tombol Cari YouTube (PANN)
+try {
+    android.view.ViewGroup root = findViewById(android.R.id.content);
+    if (root != null) {
+        float d = getResources().getDisplayMetrics().density;
+        android.widget.ImageButton ytBtn = new android.widget.ImageButton(this);
+        ytBtn.setImageResource(R.drawable.ic_search);
+        ytBtn.setBackgroundColor(0xCC1E1E24);
+        ytBtn.setContentDescription("Cari YouTube");
+        ytBtn.setOnClickListener(new android.view.View.OnClickListener() {
+            @Override
+            public void onClick(android.view.View v) {
+                startActivity(new android.content.Intent(
+                        MainActivity.this, YtSearchActivity.class));
+            }
+        });
+
+        android.widget.FrameLayout.LayoutParams lp =
+                new android.widget.FrameLayout.LayoutParams(
+                        (int) (46 * d), (int) (46 * d));
+        lp.gravity = android.view.Gravity.TOP | android.view.Gravity.END;
+        lp.setMargins((int) (8 * d), (int) (56 * d), (int) (12 * d), (int) (8 * d));
+
+        root.addView(ytBtn, lp);
+    }
+} catch (Exception ignored) {}
     }
 
 
