@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8",
+  "versionCode": 13,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
@@ -11,10 +11,11 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-06.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-07.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-08.b64",
-    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64"
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-10.b64"
   ],
-  "notes": "Foto profil tajam dan bisa diketuk di kanan atas, teks Profil tidak kepotong, ada tingkat kesulitan Mudah/Sedang/Susah.",
+  "notes": "Menu Teman lengkap: tambah teman pakai kode, chat berdua teks/voice note/foto/video pendek, Undang Main dari chat dan lobby. Jeda antarsoal sekarang 10 detik.",
   "encoding": "base64",
-  "apkSize": 6392062,
-  "sha256": "4cb6a892c69e71d374887379ca76d5184f01e8bfff5ada4ef864f9c43fcdbde3"
+  "apkSize": 6424830,
+  "sha256": "9df14b38f95193d698646f115be2ac8f137214b2365d1341f521e10f81afa761"
 }
