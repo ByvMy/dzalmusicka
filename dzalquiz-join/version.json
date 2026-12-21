@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0",
+  "versionCode": 15,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
@@ -14,8 +14,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-10.b64"
   ],
-  "notes": "Foto podium tidak terbalik lagi, dialog Kirim Media chat teman diperbaiki (Foto Galeri/Kamera/Video), fallback podium hanya bila selfie dilewati atau gagal.",
+  "notes": "Hapus pesan chat teman (tekan lama: hapus untuk saya / untuk semua), menu Teman ala Messenger terpisah dari Cari Teman, ikon Tentang dan Pengaturan di Profil.",
   "encoding": "base64",
-  "apkSize": 6428926,
-  "sha256": "9e0eaccb2dc32583ae2e3a3f154cd065dc3c673c2d80067d8076f47957e8e168"
+  "apkSize": 6433022,
+  "sha256": "2696f65f6b8beb1783e2e9a1a7ebc4386c3b6ab1e64774b7088161b1a561b8bf"
 }
