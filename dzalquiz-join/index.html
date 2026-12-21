@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan DzalQuiz</title>
+<meta property="og:title" content="Undangan DzalQuiz">
+<meta property="og:description" content="Ketuk untuk masuk room DzalQuiz bareng temanmu.">
+<style>
+  body{margin:0;font-family:system-ui,sans-serif;background:#241547;color:#fff;
+       display:flex;min-height:100vh;align-items:center;justify-content:center}
+  .card{max-width:420px;margin:20px;padding:32px 24px;background:#3a2a6b;
+        border-radius:20px;text-align:center}
+  h1{margin:0 0 8px;font-size:30px}
+  .code{font-size:52px;font-weight:800;letter-spacing:6px;color:#ffc93c;margin:18px 0}
+  a.btn{display:block;background:#ffc93c;color:#241547;font-weight:800;
+        font-size:20px;padding:16px;border-radius:14px;text-decoration:none}
+  p{color:#d8d2f2;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🧠 DzalQuiz</h1>
+  <p>Kamu diajak main kuis bareng! Kode room-nya:</p>
+  <div class="code" id="code">····</div>
+  <a class="btn" id="open" href="#">Buka DzalQuiz &amp; Masuk Room</a>
+  <p id="hint">Kalau DzalQuiz sudah terpasang, aplikasi akan terbuka sendiri.
+     Kalau belum, pasang dulu DzalQuiz-nya, lalu buka aplikasi dan
+     masukkan kode di atas.</p>
+</div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var raw = (q.get('c') || q.get('join') || q.get('code') ||
+             location.hash.replace('#','') || '').toUpperCase();
+  var code = raw.replace(/[^A-Z0-9]/g,'').slice(0,4);
+  if (code.length === 4) {
+    document.getElementById('code').textContent = code;
+    var url = 'dzalquiz://join/' + code;
+    document.getElementById('open').href = url;
+    setTimeout(function(){ location.href = url; }, 700);
+  } else {
+    document.getElementById('code').textContent = '????';
+    document.getElementById('hint').textContent =
+      'Kode room tidak terbaca dari tautan ini. Minta kode 4 karakternya ke host, lalu masukkan di aplikasi DzalQuiz.';
+    document.getElementById('open').style.display = 'none';
+  }
+</script>
+</body>
+</html>
