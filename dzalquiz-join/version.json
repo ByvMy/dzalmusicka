@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6",
+  "versionCode": 11,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
@@ -13,8 +13,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-08.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64"
   ],
-  "notes": "Sambungan room menyambung ulang otomatis, jeda hasil 12 detik, mic dan foto podium diperbaiki, update langsung dari aplikasi.",
+  "notes": "Mic jadi voice note di chat (tahan-lepas), chat lebih besar, pesan masuk/keluar room, jeda hasil 15 detik, level Lv. di profil dan room, foto profil dan logo diperbaiki, tampilan lebih simpel, perbaikan crash dan reconnect tetap di soal.",
   "encoding": "base64",
-  "apkSize": 5204222,
-  "sha256": "895641843d9e18a10c5a75db38c5796bcc66bc2ada8781ecb2630c6b50f5d3ee"
+  "apkSize": 6383870,
+  "sha256": "b8b1e034c54ba526ffe076f4a3d7de403c9784e00fa4b6aeb0a30042cc1b25d5"
 }
