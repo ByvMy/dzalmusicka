@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.1",
+  "versionCode": 16,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
@@ -14,8 +14,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-10.b64"
   ],
-  "notes": "Hapus pesan chat teman (tekan lama: hapus untuk saya / untuk semua), menu Teman ala Messenger terpisah dari Cari Teman, ikon Tentang dan Pengaturan di Profil.",
+  "notes": "Versi tampil di pembuka, Profil cukup simbol roda gigi (Tentang di dalam Pengaturan), tombol Kembali bawah Profil dihilangkan.",
   "encoding": "base64",
   "apkSize": 6433022,
-  "sha256": "2696f65f6b8beb1783e2e9a1a7ebc4386c3b6ab1e64774b7088161b1a561b8bf"
+  "sha256": "9f2dc760fceb6e4bda1e1e5eac6d6cd743b4515f6b43177982bc121dc8fb876f"
 }
