@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7",
+  "versionCode": 12,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
@@ -13,8 +13,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-08.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64"
   ],
-  "notes": "Mic jadi voice note di chat (tahan-lepas), chat lebih besar, pesan masuk/keluar room, jeda hasil 15 detik, level Lv. dan avatar custom, foto profil/logo/tampilan diperbaiki, volume backsound bisa diatur, perbaikan crash dan reconnect tetap di soal.",
+  "notes": "Foto profil tajam dan bisa diketuk di kanan atas, teks Profil tidak kepotong, ada tingkat kesulitan Mudah/Sedang/Susah.",
   "encoding": "base64",
-  "apkSize": 6387966,
-  "sha256": "4dd631552d139c20255001e8ed06265432f2076a3828c0932cfb50c184bcb051"
+  "apkSize": 6392062,
+  "sha256": "4cb6a892c69e71d374887379ca76d5184f01e8bfff5ada4ef864f9c43fcdbde3"
 }
