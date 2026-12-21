@@ -1,20 +1,20 @@
 {
   "versionCode": 10,
   "versionName": "1.6",
-  "apkUrl": "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
+  "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-02.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-03.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-04.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-05.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-06.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-07.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-08.b64",
-    "https://cdn.statically.io/gh/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64"
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-02.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-03.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-04.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-05.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-06.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-07.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-08.b64",
+    "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64"
   ],
   "notes": "Sambungan room menyambung ulang otomatis, jeda hasil 12 detik, mic dan foto podium diperbaiki, update langsung dari aplikasi.",
   "encoding": "base64",
   "apkSize": 5204222,
-  "sha256": "59699ee368cc1862c99744d7d7b64c7c64cd6684bbf73376b5ec9f0f23edec99"
+  "sha256": "895641843d9e18a10c5a75db38c5796bcc66bc2ada8781ecb2630c6b50f5d3ee"
 }
