@@ -14,8 +14,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-10.b64"
   ],
-  "notes": "Foto podium diperbaiki: selfie kamera depan tidak terbalik lagi. Fallback avatar/foto profil hanya bila selfie dilewati atau gagal.",
+  "notes": "Foto podium tidak terbalik lagi, dialog Kirim Media chat teman diperbaiki (Foto Galeri/Kamera/Video), fallback podium hanya bila selfie dilewati atau gagal.",
   "encoding": "base64",
   "apkSize": 6428926,
-  "sha256": "bdc13871346039e21f844187647395735306efad3e159c73ca8f2b1b23d99fff"
+  "sha256": "9e0eaccb2dc32583ae2e3a3f154cd065dc3c673c2d80067d8076f47957e8e168"
 }
