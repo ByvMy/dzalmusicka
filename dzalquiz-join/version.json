@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.2",
+  "versionCode": 17,
+  "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
   "apkParts": [
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-01.b64",
@@ -14,8 +14,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-10.b64"
   ],
-  "notes": "Versi tampil di pembuka, Profil cukup simbol roda gigi (Tentang di dalam Pengaturan), tombol Kembali bawah Profil dihilangkan.",
+  "notes": "Admin Panel versi aman: tombol Laporkan di profil pemain dan chat teman, ban/sembunyi akun nakal bertanda tangan admin.",
   "encoding": "base64",
-  "apkSize": 6433022,
-  "sha256": "9f2dc760fceb6e4bda1e1e5eac6d6cd743b4515f6b43177982bc121dc8fb876f"
+  "apkSize": 6445310,
+  "sha256": "eae1714abf5d1f143d838b6dd380be91695795dbc9261c4b1d9db4951d8c194a"
 }
