@@ -13,8 +13,8 @@
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-08.b64",
     "https://raw.githubusercontent.com/ByvMy/dzalmusicka/main/dzalquiz-join/part-09.b64"
   ],
-  "notes": "Mic jadi voice note di chat (tahan-lepas), chat lebih besar, pesan masuk/keluar room, jeda hasil 15 detik, level Lv. di profil dan room, foto profil dan logo diperbaiki, tampilan lebih simpel, perbaikan crash dan reconnect tetap di soal.",
+  "notes": "Mic jadi voice note di chat (tahan-lepas), chat lebih besar, pesan masuk/keluar room, jeda hasil 15 detik, level Lv. dan avatar custom, foto profil/logo/tampilan diperbaiki, volume backsound bisa diatur, perbaikan crash dan reconnect tetap di soal.",
   "encoding": "base64",
-  "apkSize": 6383870,
-  "sha256": "bec996d06a5b24bfe0335183ffac739d88aa71dc2afbbaa542befb12db2c30ce"
+  "apkSize": 6387966,
+  "sha256": "4dd631552d139c20255001e8ed06265432f2076a3828c0932cfb50c184bcb051"
 }
